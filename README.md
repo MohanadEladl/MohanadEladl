@@ -27,16 +27,24 @@ A small language model (360M parameters) that I fine-tuned with LoRA on the Alpa
 
 `PEFT / LoRA` `Transformers` `llama.cpp` `WebAssembly`
 
+### [Maqal](https://github.com/MohanadEladl/Maqal-UI)
+
+A place to read and write articles, with picture uploads, comments, saved articles and an admin area. I built it as an Angular front end on an ASP.NET Core API: [front end](https://github.com/MohanadEladl/Maqal-UI) · [API](https://github.com/MohanadEladl/ArticleApp-WebAPI).
+
+<a href="https://github.com/MohanadEladl/Maqal-UI"><img src="assets/maqal.webp" width="100%" alt="Maqal's article list, with the newest story and its cover picture first"></a>
+
+`Angular` `TypeScript` `Angular Material` `ASP.NET Core 8` `MySQL`
+
 ### More projects
 
 | Project | What it does | Built with |
 |---|---|---|
 | [Escape the Fire](https://github.com/MohanadEladl/Fire-Escape-Game) | Compares A*, BFS and greedy search as they flee a spreading fire. The animation above is based on it. | Python, Pygame |
-| [ArticleApp API](https://github.com/MohanadEladl/ArticleApp-WebAPI) | REST API for articles, comments and profiles, with JWT login and user roles | C#, ASP.NET Core 8, MySQL |
 | [Egyptian Stock Market Analysis](https://github.com/MohanadEladl/Egyptian-Stock-Market-Analysis) | Team study testing whether company debt relates to stock momentum, sector by sector | Python, pandas, SciPy |
 
 ## What I work with
 
 - **AI and data:** PyTorch-based fine-tuning, Hugging Face, YOLO, pandas, scikit-learn
 - **Backend:** Python, FastAPI, C#, ASP.NET Core, Entity Framework, MySQL
+- **Front end:** Angular, TypeScript, SCSS
 - **Systems:** Docker, ROS2, Raspberry Pi, Linux, Git
