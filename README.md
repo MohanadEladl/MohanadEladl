@@ -29,7 +29,7 @@ A small language model (360M parameters) that I fine-tuned with LoRA on the Alpa
 
 ### [Maqal](https://github.com/MohanadEladl/Maqal-UI)
 
-A place to read and write articles, with picture uploads, comments, saved articles and an admin area. I built it as an Angular front end on an ASP.NET Core API: [front end](https://github.com/MohanadEladl/Maqal-UI) · [API](https://github.com/MohanadEladl/ArticleApp-WebAPI).
+A place to read and write articles, with picture uploads, comments, saved articles and an admin area. I built it as an Angular front end on an ASP.NET Core API: [front end](https://github.com/MohanadEladl/Maqal-UI) · [API](https://github.com/MohanadEladl/Maqal-API).
 
 <a href="https://github.com/MohanadEladl/Maqal-UI"><img src="assets/maqal.webp" width="100%" alt="Maqal's article list, with the newest story and its cover picture first"></a>
 
